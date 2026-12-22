@@ -30,5 +30,3 @@ The replay starts with 72 stone and two wood. Each row is a separate chance to i
 [Terrain](lab/terrain.py) rebuilds the map from one survey. A missing or repeated column cannot prove a cell is safe. [The planner](lab/survival.py) uses breadth-first search, returns only the first step and changes its goal to shelter at night or low health. [Replay tests](tests/test_terrain.py) show what happens when an obstacle blocks the direct route.
 
 The model assumes a flat grid and a single actor. It does not simulate network delays, gravity or changes by another player.
-
-Project by Rain, developed with AI assistance.
